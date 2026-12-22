@@ -45,8 +45,8 @@
         }
 
        .logo-item .perseus-logo {
-            height: 210px !important;
-            max-height: 210px !important; /* Add this line! */
+            height: 100px !important;
+            max-height: 100px !important; /* Add this line! */
             width: auto !important;  
         }
 
@@ -847,15 +847,15 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 80px; /* Large space between logos */
+            gap: 30px; /* Large space between logos */
             flex-wrap: wrap;
         }
 
         .logo-item img {
             max-height: 85px; /* Keeps logos uniform height */
             width: auto;
-            filter: grayscale(100%); /* Makes them gray like the screenshot */
-            opacity: 0.6;
+            filter: grayscale(0%); /* Makes them gray like the screenshot */
+            opacity: 1;
             transition: all 0.3s ease;
         }
 
@@ -863,6 +863,9 @@
         .logo-item img:hover {
             filter: grayscale(0%);
             opacity: 1;
+        }
+           .logo-item img[src*="oxfam"] {
+            max-height: 55px !important;
         }
 
                 /* Ready to Partner Section */
@@ -1794,16 +1797,32 @@
         <div class="logo-grid">
             <!-- I am using placeholder logos for now. You can replace the src="" with your own image files later. -->
             <div class="logo-item">
-                <img src="images/AngloGold.png" alt="AngloGold Ashanti">
+                <img src="images/Anglogold.png" alt="AngloGold Ashanti">
             </div>
             <div class="logo-item">
-                <img src="images/oxfam.webp" alt="Oxfam">
+                <img src="images/Oxfam.png" alt="Oxfam" style="height: 50px; width: auto;">
             </div>
 
            <div class="logo-item">
             <img class="perseus-logo" src="images/perseus-logo.jpg" alt="Perseus">
         </div>
-            
+          
+         <div class="logo-item">
+                <img src="images/Zincjin.png" alt="Zinjin">
+        </div>
+
+        <div class="logo-item">
+                <img src="images/Goldfields.jpg" alt="Goldfields">
+        </div>
+
+        <div class="logo-item">
+                <img src="images/Asantegold.png" alt="Asante Gold">
+        </div>
+
+        <div class="logo-item">
+            <img src="images/Newmount.jpg" alt="Newmont">
+        </div>
+
         </div>
     </section>
 
